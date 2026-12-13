@@ -8,7 +8,7 @@ CS student at FERI Maribor. I build full-stack web apps and deploy them, and C++
 
 ## Projects
 
-**[CS Courses](https://cs-courses.vercel.app)** | 117-topic interactive reference for core computer science. Algorithms, data structures, calculus, discrete math, databases. 53 live visualizers, including David sort, my own leaderboard sort, bilingual EN/DE, KaTeX math rendering. React + Vite.
+**[CS Courses](https://cs-courses.vercel.app)** | 116-topic interactive reference for core computer science. Algorithms, data structures, calculus, discrete math, databases. 52 live visualizers, bilingual EN/DE, KaTeX math rendering. React + Vite.
 
 **[SQL Playground](https://sql-playground-weld.vercel.app)** | Run real SQL in the browser: SQLite compiled to WebAssembly, live schema explorer, 12 guided exercises checked against actual result sets. TypeScript, 58 Vitest unit tests.
 
