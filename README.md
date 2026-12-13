@@ -1,14 +1,14 @@
 # David Jelen
 
-CS student in Slovenia. I build full-stack web apps and deploy them.
+CS student at FERI Maribor. I build full-stack web apps and deploy them, and C++ is my strongest language.
 
-**Stack:** React, TypeScript, Laravel, PHP, MySQL, REST APIs, JavaScript
+**Stack:** C++, React, TypeScript, Laravel, PHP, MySQL, REST APIs, JavaScript
 
 ---
 
 ## Projects
 
-**[CS Courses](https://cs-courses.vercel.app)** | 97-topic interactive reference for core computer science. Algorithms, data structures, calculus, discrete math, databases. 51 live visualizers, bilingual EN/DE, KaTeX math rendering. React + Vite.
+**[CS Courses](https://cs-courses.vercel.app)** | 117-topic interactive reference for core computer science. Algorithms, data structures, calculus, discrete math, databases. 53 live visualizers, including David sort, my own leaderboard sort, bilingual EN/DE, KaTeX math rendering. React + Vite.
 
 **[SQL Playground](https://sql-playground-weld.vercel.app)** | Run real SQL in the browser: SQLite compiled to WebAssembly, live schema explorer, 12 guided exercises checked against actual result sets. TypeScript, 58 Vitest unit tests.
 
@@ -28,4 +28,4 @@ CS student in Slovenia. I build full-stack web apps and deploy them.
 **Email:** jelenprogramming@gmail.com  
 **Languages:** EN / DE (C1)
 
-Open to freelance work and junior roles in Slovenia and Austria.
+Looking for student work (študentsko delo): remote in Slovenia, hybrid, or on-site in Maribor.
