@@ -8,6 +8,8 @@ CS student at FERI Maribor. I build full-stack web apps and deploy them, and C++
 
 ## Projects
 
+**[Sensor station](https://github.com/jelenProgramming/sensor-station)** | C++26 server that reads binary sensor frames over TCP, checks a CRC-16, and draws the last 120 values per sensor as charts in the browser over Server-Sent Events. `#embed`, `std::expected`, constexpr CRC.
+
 **[CS Courses](https://cs-courses.vercel.app)** | 116-topic interactive reference for core computer science. Algorithms, data structures, calculus, discrete math, databases. 52 live visualizers, bilingual EN/DE, KaTeX math rendering. React + Vite.
 
 **[SQL Playground](https://sql-playground-weld.vercel.app)** | Run real SQL in the browser: SQLite compiled to WebAssembly, live schema explorer, 14 guided exercises checked against actual result sets. TypeScript, 65 Vitest unit tests.
