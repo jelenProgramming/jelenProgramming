@@ -18,11 +18,13 @@ CS student at FERI Maribor. I build full-stack web apps and deploy them, and C++
 
 **[JobTrack](https://job-tracker-web-fawn.vercel.app)** | Track job applications from wishlist to offer. Auth with Laravel Sanctum, kanban-style status, event timeline per application. React + Laravel.
 
+**[Invoicer](https://invoicer-web-five.vercel.app)** | Multi-user invoicing for freelancers: clients, line items, dashboard totals, and PDF export. React + Laravel Sanctum.
+
 **[Consensus Weather](https://weather-app-jelen.vercel.app)** | Averages 13+ national weather models (ECMWF, GFS, ICON and more) into one calculated forecast with a confidence score, over a live animated sky. React.
 
 **[Konjugationstrainer](https://deutsch-trainer-orcin.vercel.app)** | German verb conjugation drill with instant feedback. Accepts umlauts and alternate spellings. React.
 
-**[GitHub Dev Tracker](https://github-dev-card-generator-gamma.vercel.app)** | Generate a shareable developer card from any GitHub username. Stats, top languages, repo count.
+**[GitHub Dev Tracker](https://github-dev-card-generator-gamma.vercel.app)** | Generate a shareable developer card from any GitHub username. Stats, top languages by bytes, most-starred repos, PNG export.
 
 ---
 
